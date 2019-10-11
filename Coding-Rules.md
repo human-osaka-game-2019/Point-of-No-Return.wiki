@@ -1,4 +1,3 @@
-# Coding Rules #
 ## Variable ##
 小文字、スネークケース
 Lower case , Snake case and noun.
