@@ -1,5 +1,5 @@
 ## Variable ##
-小文字、スネークケース
+小文字、スネークケース、名詞  
 Lower case , Snake case and noun.
 
 >インスタンス名(Instance Name)  
@@ -11,18 +11,12 @@ Lower case and camel case.
 Upper camel case and Verb.
 
 ## Class & Struct & Enumeration ##
-アッパーケース。  
+アッパーケース。名詞。  
 Upper case.
 
-## Define ##
-アッパーキャメル、スネークケース。 
-Upper camel case and Snake case.　　  
-グローバルな定数はDefineを使う。  
-But use `Define` to global constant.
-
 ## Constant ##
-クラス、構造体のメンバ変数の定数は`const`を用いる。  
-use `const` in class and struct's member.
+大文字、スネークケース。 
+Upper case and Snake case.  
 
 ## File Name ##
 小文字、スネークケース。  
