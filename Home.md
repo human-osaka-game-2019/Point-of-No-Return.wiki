@@ -6,4 +6,4 @@ Welcome to the Point-of-No-Return wiki!
 |Coding Rules|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/Coding-Rules|
 |Develop Flow|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/Develop-Flow|
 |Git moji|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/gitmoji|
-|Class diagram||
+|Class diagram|https://docs.google.com/spreadsheets/d/1-sJI_T_m6ge6LljR5Puxor4dECQTBZbEMWWTWbSyJRE/edit#gid=0|
