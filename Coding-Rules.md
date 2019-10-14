@@ -19,7 +19,7 @@ Upper case.
 Upper case and Snake case.  
 
 ## File Name ##
-小文字、スネークケース。  
+小文字、スネークケース。名詞。
 Lower case and Snake case.
 
 ## Primitive Type ##
