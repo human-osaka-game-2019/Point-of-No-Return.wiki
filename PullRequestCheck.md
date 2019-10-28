@@ -12,5 +12,5 @@ h のinclude 順序
 7.他の.h 
 ```
 - [ ] DoxygenCommentは正しいか
- - @fn が書かれている
+ - @fn が書かれていないか
  - @return を返り値ないのに書いていないか
