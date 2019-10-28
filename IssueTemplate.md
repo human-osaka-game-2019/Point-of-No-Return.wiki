@@ -1,5 +1,5 @@
-```
 # Title : Pull Request
+```
 
  概要
 
@@ -26,8 +26,8 @@
 
 ```
 ***
-```
 # Title : issue
+```
 
  概要
 
@@ -49,8 +49,8 @@
 
 ```
 ***
-```
 # Title : BugRevisionIssue
+```
 
  概要
 
