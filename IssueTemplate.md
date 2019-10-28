@@ -26,7 +26,7 @@
 
 
 ```
-## issue
+## Issue
 ```
 # Title
 
