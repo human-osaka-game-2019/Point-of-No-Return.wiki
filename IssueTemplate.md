@@ -1,7 +1,5 @@
 ## Pull Request
 ```
-# Title
-
 ## 概要
 
 <!-- 関連するissue番号 -->
@@ -27,8 +25,6 @@
 ```
 ## Issue
 ```
-# Title
-
 ## 概要
 
 <!-- 親issueなら子issueの番号 -->
@@ -50,8 +46,6 @@
 ```
 ## BugRevisionIssue
 ```
-# Title
-
 ## 概要
 
 <!-- どこでバグが出たか -->
