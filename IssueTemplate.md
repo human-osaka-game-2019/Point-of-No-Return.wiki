@@ -1,5 +1,3 @@
-
-
 # title : Pull Request
 
 ## 概要
