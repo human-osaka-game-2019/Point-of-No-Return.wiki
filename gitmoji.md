@@ -16,3 +16,4 @@
 |:boom:|```:boom:```|大きな変化をもたらす|
 |:see_no_evil:|```:see_no_evil:```|.gitignoreを追加|
 |:camera_flash:|```:camera_flash:```|画像追加|
+|:recycle:|```:recycle:```|コードのリファクタリング|
