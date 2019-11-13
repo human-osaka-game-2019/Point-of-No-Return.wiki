@@ -1,3 +1,4 @@
+## PullRequestCheck
 - [ ] 無関係なヘッダを include していないか
 - [ ] h,cpp の最後が改行されているか
 - [ ] h のinclude順は正しいか
@@ -14,3 +15,21 @@ h のinclude 順序
 - [ ] DoxygenCommentは正しいか
  - @fn が書かれていないか
  - @return を返り値ないのに書いていないか
+
+CommitCheck
+
+- [ ] 行末の改行
+- [ ] doxygenのコメント
+- [ ] スペースの有無の統一
+- [ ] 命名規則に沿っているか
+- [ ] コミットメッセージ
+- [ ] includeの順番
+
+PushCheck
+- [ ] コミットの分け方、メッセージ
+- [ ] ビルドが通るか
+- [ ] 動作確認
+
+ 
+
+
