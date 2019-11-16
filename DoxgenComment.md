@@ -7,12 +7,12 @@
 関数
 ```
 /**
-* @brief 説明（～する関数）
-* @param[in] a(引数名) 引数の説明
-* @param[out] b(引数名) 引数の説明
-* @return bool 戻り値の説明
-* @details 注意点
-*/
+ * @brief 説明（～する関数）
+ * @param[in] a(引数名) 引数の説明
+ * @param[out] b(引数名) 引数の説明
+ * @return bool 戻り値の説明
+ * @details 注意点
+ */
 bool function(int a, int &b) {
     b = a + 3;
     return true;
@@ -21,28 +21,28 @@ bool function(int a, int &b) {
 クラス
 ```
 /**
-* @brief 説明
-* @details 注意点
-*/
+ * @brief 説明
+ * @details 注意点
+ */
 class Cclass
 {
 public:
     /**
-    * @brief コンストラクタの簡単な説明
-    */
+     * @brief コンストラクタの簡単な説明
+     */
     Cclass(){}
     /**
-    * @brief デストラクタの簡単な説明
-    */
+     * @brief デストラクタの簡単な説明
+     */
     ~Cclass(){}
 };
 ```
 名前空間
 ```
 /**
-* @brief 説明
-* @details 注意点
-*/
+ * @brief 説明
+ * @details 注意点
+ */
 namespace Namae
 {
 
