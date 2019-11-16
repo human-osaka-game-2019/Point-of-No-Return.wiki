@@ -48,4 +48,20 @@ namespace Namae
 
 }
 ```
-[参考にしたサイト](https://qiita.com/wakaba130/items/faa6671bd5c954cb2d02)
+enum
+```
+/**
+ * @enum Enum
+ * 列挙体の説明
+ */
+enum Enum {
+    //! 列挙体の各要素へのコメント
+    EnumItem1 = 0x00,
+
+    //! 列挙体の各要素へのコメント
+    EnumItem2 = 0x01
+};
+```
+
+[参考にしたサイト1](https://qiita.com/wakaba130/items/faa6671bd5c954cb2d02)  
+[参考にしたサイト2](https://qiita.com/inabe49/items/23e615649e8539d857a8)
