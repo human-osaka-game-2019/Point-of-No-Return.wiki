@@ -10,5 +10,5 @@ Welcome to the Point-of-No-Return wiki!
 |IssueTemplate|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/IssueTemplate|
 |PullRequestCheck|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/PullRequestCheck|
 |Version|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/Version|
-
+|DoxgenComment|https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/DoxgenComment|
 
