@@ -13,8 +13,8 @@ h のinclude 順序
 7.他の.h 
 ```
 - [ ] DoxygenCommentは正しいか
- - @fn が書かれていないか
- - @return を返り値ないのに書いていないか
+
+[DoxgenComment](https://github.com/human-osaka-game-2019/Point-of-No-Return/wiki/DoxgenComment)
 
 CommitCheck
 
